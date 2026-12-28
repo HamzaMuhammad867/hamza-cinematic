@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Hamza Jamil, PMP®</title>
+<meta name="claude:search" content="A cinematic, dark and red personal portfolio website for a Dubai-based technical project manager and full-stack AI engineer. Visitors scroll through an animated hero with a giant wordmark, an orbiting skills universe, an interactive career clock and a 3D arc of project cards, then reach contact links. It resembles a film title sequence or a creative studio showreel.">
+<meta name="description" content="Hamza Jamil — Technical Project Manager (PMP®), Senior Full Stack Developer and AI Engineer in Dubai, UAE.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="/src/styles/chat.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <filter id="wear" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="4" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -14 9.8" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="in" result="punched"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="w"/>
+    <feDisplacementMap in="punched" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="bar" id="bar">
+  <a class="mark" href="/" aria-label="Home">HJ<i>.</i></a>
+  <nav>
+    <a href="/">Home</a>
+    <a href="#about">About</a>
+    <a href="#pmp">PMP®</a>
+    <a href="#stack">Stack</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a href="#journal">Journal</a>
+    <a class="cv" href="/public/Hamza_Jamil_CV.pdf" download="Hamza_Jamil_CV.pdf">CV ↓</a>
+    <a class="cta" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- Scene 1 — the opening -->
+<section class="hero" id="top" aria-label="Introduction">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="dots" aria-hidden="true"></div>
+  <h1 class="word" data-depth="0.25"><span>HAMZA</span></h1>
+  <div class="me" data-depth="0.6"><img src="assets/hamza.webp" alt="Hamza Jamil in a black suit" width="882" height="1019"></div>
+  <svg class="wires" id="wires" aria-hidden="true"></svg>
+  <ul class="chips" data-depth="0.9">
+    <li data-x="14" data-y="34" data-tx="38" data-ty="44">PMP® certified</li>
+    <li data-x="10" data-y="58" data-tx="36" data-ty="62">7+ years</li>
+    <li data-x="78" data-y="30" data-tx="60" data-ty="40">Agentic AI &amp; MCP</li>
+    <li data-x="82" data-y="54" data-tx="63" data-ty="60">40+ projects</li>
+    <li data-x="76" data-y="76" data-tx="61" data-ty="80">Dubai, UAE</li>
+  </ul>
+  <div class="lower">
+    <p class="name">Hamza Jamil, <span>PMP®</span></p>
+    <p class="role">Technical Project Manager <b>·</b> Full Stack <b>·</b> AI Engineer</p>
+    <p class="hi">Welcome to my work</p>
+  </div>
+  <a class="cue" href="#about" aria-label="Scroll to about">Scroll</a>
+</section>
+
+
+<!-- About — who I am, right after the portrait -->
+<section class="about" id="about" aria-labelledby="about-t">
+  <div class="about-in">
+    <p class="kick">About me</p>
+    <h2 id="about-t">I turn business problems into production software, and I lead the teams that ship it.</h2>
+    <div class="about-cols">
+      <div class="about-tx">
+        <p>I'm Hamza Jamil, a PMP®-certified Technical Project Manager and full-stack / AI engineer based in Dubai. For more than seven years I've delivered SaaS platforms, AI agents and enterprise systems for clients in the UAE and abroad.</p>
+        <p>At Zainlee Technologies in Dubai I lead delivery and run company IT: six enterprise launches ahead of schedule and around 20% under budget, rollout timelines cut by 30%, platform adoption up 40%, and AI and automation products running in production.</p>
+        <p>I still write code. My recent work spans MCP-based chatbots, LangChain pipelines, .NET 8 on Azure and React front ends, so I can talk to engineers and to the board in the same day. I work in a hybrid way: a clear plan for budgets and contracts, short sprints inside it, and risks reviewed every week.</p>
+        <p class="about-facts"><a class="about-cv" href="/public/Hamza_Jamil_CV.pdf" download="Hamza_Jamil_CV.pdf">Download my CV ↓</a><span>Dubai, UAE</span><span>Available immediately</span><span>English · Urdu</span><span>B.Sc. Information Technology, UET</span></p>
+      </div>
+      <ul class="about-stats"><li><b>7<i>+</i></b><span>years delivering software</span></li><li><b>40<i>+</i></b><span>projects delivered</span></li><li><b>6<i>+</i></b><span>enterprise launches ahead of schedule</span></li><li><b>30<i>%</i></b><span>faster rollouts</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- Credential band -->
+<section class="cred" id="pmp" aria-label="PMP certification">
+  <div class="cred-in">
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text><textPath href="#ring">PROJECT MANAGEMENT PROFESSIONAL · CERTIFIED 2026 · </textPath></text></svg>
+      <b>PMP<sup>®</sup></b>
+    </div>
+    <div class="cred-tx">
+      <h2>Project Management Professional (PMP)<sup>®</sup></h2>
+      <p>Project Management Institute · Certified October 2026 · Valid to October 2029</p>
+      <p class="sub">The global standard for leading projects across predictive, agile and hybrid delivery.</p>
+    </div>
+    <a class="btn red" href="https://www.credly.com/badges/a06035dd-7807-4182-8dcf-40117b003f98" target="_blank" rel="noopener">Verify on Credly</a>
+  </div>
+</section>
+
+<!-- Scene 2 — the stack universe -->
+<section class="uni" id="stack" aria-label="Skills and tools">
+  <div class="stage">
+    <canvas class="ribbon" id="ribbon" aria-hidden="true"></canvas>
+    <div class="core" aria-hidden="true"><span></span></div>
+    <header class="uni-head">
+      <h2>The stack I ship with</h2>
+      <p>Seven years of turning business problems into production software: AI agents, SaaS platforms, cloud and the IT that keeps a company running.</p>
+    </header>
+    <ul class="cards" id="cards"></ul>
+  </div>
+</section>
+
+<!-- Scene 3 — the journey -->
+<section class="time" id="journey" aria-label="Career timeline">
+  <div class="room" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="time-in">
+    <div class="time-copy">
+      <h2>A journey through time</h2>
+      <p class="hint">Move across the timeline — the clock follows you.</p>
+      <article class="yr" id="yr" aria-live="polite"></article>
+    </div>
+    <svg class="clock" id="clock" viewBox="-220 -220 440 440" aria-hidden="true"></svg>
+  </div>
+  <div class="rail" id="rail" role="tablist" aria-label="Choose a year"></div>
+</section>
+
+<!-- Scene 4 — the work -->
+<section class="work" id="work" aria-label="Projects">
+  <header class="work-head">
+    <h2>Selected work</h2>
+    <p>Products I led or built. Client code stays private; the stories don't. Tap a screen to open it.</p>
+  </header>
+  <div class="arena" id="arena">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="arc" id="arc"></div>
+  </div>
+  <div class="nav-work">
+    <button type="button" id="prev" aria-label="Previous project">←</button>
+    <button type="button" id="next" aria-label="Next project">→</button>
+  </div>
+</section>
+
+
+<!-- Journal -->
+<section class="journal" id="journal" aria-labelledby="journal-t">
+  <header class="journal-head">
+    <h2 id="journal-t">Journal</h2>
+    <p>Short notes on delivery, AI and the craft of shipping.</p>
+  </header>
+  <div class="jr-grid">
+    <article class="jr">
+      <p class="jr-m"><b>Delivery</b> · Nov 2026</p>
+      <h3>Six launches early, and under budget</h3>
+      <p class="jr-x">What actually moved the dates on six enterprise projects at Zainlee: a hybrid plan, small releases, and saying no early.</p>
+      <div class="jr-b" hidden><p>Most of the time we won back did not come from working faster. It came from deciding sooner: scope frozen per release, risks reviewed every week, and one person accountable for every dependency.</p><p>We ran a hybrid model: a predictive plan for contracts and budgets, and two-week sprints inside it. Clients saw a working build every fortnight, so feedback arrived while it was still cheap to act on.</p><p>The result was six enterprise launches ahead of schedule and about 20% under budget, and a rollout framework that cut later timelines by roughly 30%.</p></div>
+      <button type="button" class="jr-more" aria-expanded="false">Read note</button>
+    </article>
+    <article class="jr">
+      <p class="jr-m"><b>AI</b> · Oct 2026</p>
+      <h3>Why I build chatbots on MCP now</h3>
+      <p class="jr-x">Model Context Protocol turned our chatbot from a prompt with good manners into a product that can actually do things.</p>
+      <div class="jr-b" hidden><p>Our first multi-channel bot answered questions well and did very little else. Every new capability meant new glue code for each channel.</p><p>Moving tools behind MCP servers changed that. The same booking, CRM and knowledge-base tools now serve OpenAI and Claude models alike, and adding a capability means adding one tool, not rewriting four integrations.</p><p>It also made the bot easier to trust: every tool call is logged, scoped and testable on its own.</p></div>
+      <button type="button" class="jr-more" aria-expanded="false">Read note</button>
+    </article>
+    <article class="jr">
+      <p class="jr-m"><b>Career</b> · Oct 2026</p>
+      <h3>Earning the PMP® after seven years of shipping</h3>
+      <p class="jr-x">The certification did not teach me to deliver. It gave me a shared language for the things I had learnt the hard way.</p>
+      <div class="jr-b" hidden><p>After seven years of shipping software I expected the PMP® to be a formality. It was not. It made me name things I did by instinct, such as stakeholder mapping, risk response planning and earned value, and do them on purpose.</p><p>The biggest change is in conversations with clients: a common vocabulary for scope, change and risk shortens meetings and avoids surprises.</p><p>Certified by the Project Management Institute in October 2026, valid to October 2029, and verifiable on Credly.</p></div>
+      <button type="button" class="jr-more" aria-expanded="false">Read note</button>
+    </article>
+  </div>
+</section>
+
+<!-- Scene 5 — the finale -->
+<section class="fin" id="contact" aria-label="Contact">
+  <div class="fin-glow" aria-hidden="true"></div>
+  <img class="fin-me" src="assets/hamza.webp" alt="" aria-hidden="true">
+  <div class="fin-in">
+    <h2>Let's build<br><em>what's next.</em></h2>
+    <ul class="stats" id="stats"></ul>
+    <div class="links">
+      <a class="btn red" href="mailto:hamzamuhammad867@gmail.com">hamzamuhammad867@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/mhamza867" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/HamzaMuhammad867" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="/public/Hamza_Jamil_CV.pdf" download="Hamza_Jamil_CV.pdf">Download CV</a>
+      <button class="btn ai-open" type="button" data-open-chat>Ask my AI ●</button>
+    </div>
+    <p class="avail"><a href="https://www.credly.com/badges/a06035dd-7807-4182-8dcf-40117b003f98" target="_blank" rel="noopener">PMP® certified</a> · Based in Dubai · valid UAE visa · available immediately</p>
+  </div>
+  <footer>© 2026 Hamza Jamil. Designed and built from scratch — no templates.</footer>
+</section>
+</main>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-t">
+  <button type="button" class="x" id="sheet-x" aria-label="Close">×</button>
+  <div id="sheet-body"></div>
+</dialog>
+
+<script src="js/main.js"></script>
+<script type="module" src="/src/track.js"></script>
+<script type="module" src="/src/chat.js"></script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
